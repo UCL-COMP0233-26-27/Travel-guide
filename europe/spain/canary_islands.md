@@ -6,3 +6,4 @@ https://en.wikivoyage.org/wiki/Canary_Islands?utm_source=chatgpt.com
 
 https://en.wikipedia.org/wiki/Canary_Islands?utm_source=chatgpt.com
 
+[Canary Islands](canary_islands.md)
